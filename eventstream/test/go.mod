@@ -1,10 +1,10 @@
 module github.com/fullstorydev/go/eventstream/test
 
-go 1.24
+go 1.26.0
 
 require (
 	github.com/fullstorydev/go/eventstream v0.0.0
-	golang.org/x/sync v0.0.0-20210220032951-036812b2e83c
+	golang.org/x/sync v0.25.0
 	gotest.tools/v3 v3.0.3
 )
 
