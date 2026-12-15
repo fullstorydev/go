@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directories:
+      - "/eventstream"
+      - "/eventstream/test"
+      - "/errgroup"
+      - "/examples/chatterbox"
+    # Check for updates once a week
+    schedule:
+      interval: "weekly"
