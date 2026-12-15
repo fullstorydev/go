@@ -5,7 +5,7 @@ go 1.24
 require (
 	github.com/fullstorydev/go/eventstream v0.0.0-20211031163310-f3206704c9cb
 	google.golang.org/grpc v1.56.3
-	google.golang.org/protobuf v1.33.0
+	google.golang.org/protobuf v1.36.12
 )
 
 require (
